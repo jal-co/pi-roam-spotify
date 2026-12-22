@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://shieldcn.dev/header.svg?image=https%3A%2F%2Fraw.githubusercontent.com%2Fjal-co%2Fpi-roam-spotify%2Fmain%2Fdocs%2Fheader-bg.png&title=SpotiPi&subtitle=Spotify+in+Pi+Roam&logo=https%3A%2F%2Fraw.githubusercontent.com%2Fjal-co%2Fpi-roam-spotify%2Fmain%2Fdocs%2Fpi.png&font=geist&overlay=0.8&align=left" alt="SpotiPi: Spotify in Pi Roam" />
+  <img src="https://shieldcn.dev/header.svg?image=https%3A%2F%2Fraw.githubusercontent.com%2Fjal-co%2Fpi-roam-spotify%2Fmain%2Fdocs%2Fheader-bg.png&title=SpotiPi&subtitle=Spotify+in+Pi+Roam&logo=https%3A%2F%2Fraw.githubusercontent.com%2Fjal-co%2Fpi-roam-spotify%2Fmain%2Fdocs%2Fpi.png&font=geist&overlay=0.8&align=left&size=wide" alt="SpotiPi: Spotify in Pi Roam" />
 </p>
 
 <p align="center">
