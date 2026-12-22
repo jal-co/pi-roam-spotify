@@ -16,6 +16,9 @@ It uses Spotify's Web API through an app of your own, so the sign-in and its lim
   Press a row to play it and **+** to queue it. An album or a playlist opens to its tracks.
 - **Your sidebar, your way**, from the player's settings menu (the gear): the mini player, a SpotiPi row, the mini
   player's cover, progress, controls and mark, and whether it sits at the top or the bottom.
+
+  <img alt="The settings menu: the sidebar's parts and place, Spotify's dashboard, another app, sign out" src="docs/settings.png" width="320">
+
 - **Agent tools** under `jalco__spotify__player`: `account`, `now`, `devices`, `up-next`, `search`, `playlists`,
   `liked`, `tracks-of`, `play`, `pause`, `next`, `previous`, `seek`, `volume`, `shuffle`, `repeat`, `queue`,
   `transfer` and `like`. Agents read with Viewer and change what plays as the session's agents; they never get a token.
