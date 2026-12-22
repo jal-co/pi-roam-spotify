@@ -6,6 +6,8 @@ this", "what's playing?").
 
 It uses Spotify's Web API through an app of your own, so the sign-in and its limits are yours alone.
 
+![SpotiPi: the player with a playlist open, and the mini player in the sidebar](docs/spotipi.png)
+
 ## What it adds
 
 - **A mini player** in the coding app's sidebar: what plays, with previous, play or pause, and next. Its title opens
