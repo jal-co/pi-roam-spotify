@@ -10,6 +10,7 @@
   <a href="https://github.com/jal-co/pi-roam-spotify/stargazers"><img src="https://shieldcn.dev/github/stars/jal-co/pi-roam-spotify.svg" alt="Stars" /></a>
 </p>
 
+---
 
 Spotify inside [Pi Roam](https://pi.dev/roam): what's playing, the controls, search and the queue, your devices, your
 playlists and liked songs, and tools for your agents to do the same when you ask them ("put on something calm", "skip
