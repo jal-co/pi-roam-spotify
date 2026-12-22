@@ -92,10 +92,7 @@ function Mini({
 	};
 	if (playback === undefined) return null;
 	return (
-		<section
-			aria-label="SpotiPi, now playing"
-			className="mx-2 mt-1 flex flex-col gap-2 rounded-lg bg-muted/50 p-2 text-xs"
-		>
+		<section aria-label="SpotiPi, now playing" className="flex flex-col gap-2 rounded-lg bg-muted/50 p-2 text-xs">
 			{/* The title opens SpotiPi: with the row hidden, it is the way in. */}
 			<a
 				aria-current={shown ? "page" : undefined}

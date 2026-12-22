@@ -12,3 +12,7 @@
 		transition: none;
 	}
 }
+
+/* At the bottom, SpotiPi sits last in the sidebar's body, under every other group (Threads' Settled and Archived
+   too), just above its footer. */
+:global([data-coding-places] > [data-coding-section="jalco.spotify.rail-bottom"]) { order: 1; padding-block: 0 0.5rem; }

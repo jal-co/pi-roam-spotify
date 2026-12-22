@@ -19,7 +19,7 @@ import {
 	str,
 	withAbortSignal,
 } from "@earendil-works/pi-roam/v1";
-import { thingServer } from "@earendil-works/pi-roam/v1/server";
+import { Things, thingServer } from "@earendil-works/pi-roam/v1/server";
 import {
 	type CredentialFlow,
 	CredentialFlows,
@@ -181,6 +181,12 @@ export default defineFacet((host) => {
 			// The vault is asked at each use: holding the player (to read who signed in) needs none.
 			const vault = (ctx: Ctx<PiRoamPrincipal>) => ctx.get(Secrets, {});
 			const kept = () => stored.value.value;
+			// Seeded as "Spotify" before it was SpotiPi: renamed once, unless a person named it otherwise.
+			self.onLive(async (ctx) => {
+				const things = await ctx.get(Things, {});
+				if ((await things.nameOf({ thing }, ctx)) === "Spotify")
+					await things.rename({ thing, name: "SpotiPi" }, ctx);
+			});
 
 			const clientIdIn = (ctx: Ctx<PiRoamPrincipal>): Promise<string> => {
 				const { client } = kept();
