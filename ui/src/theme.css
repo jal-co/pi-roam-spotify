@@ -1,0 +1,94 @@
+/* shadcn's tokens, read from the page's theme (Pierre Dark, or any other a person picks). Everything is scoped to
+   `[data-ui]`: `build.mjs` moves Tailwind's own variables there, so nothing reaches Pi Roam's pages. */
+@import "tailwindcss/theme.css";
+@import "shadcn/tailwind.css";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is([data-color-scheme="dark"] *));
+
+@theme inline {
+	--font-sans: var(--semantic-font-family-ui);
+	--font-mono: var(--semantic-font-family-code);
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--color-card: var(--popover);
+	--color-card-foreground: var(--foreground);
+	--color-popover: var(--popover);
+	--color-popover-foreground: var(--foreground);
+	--color-primary: var(--primary);
+	--color-primary-foreground: var(--primary-foreground);
+	--color-secondary: var(--secondary);
+	--color-secondary-foreground: var(--foreground);
+	--color-muted: var(--muted);
+	--color-muted-foreground: var(--muted-foreground);
+	--color-accent: var(--muted);
+	--color-accent-foreground: var(--foreground);
+	--color-destructive: var(--destructive);
+	--color-success: var(--success);
+	--color-warning: var(--warning);
+	--color-info: var(--info);
+	--color-border: var(--border);
+	--color-input: var(--input);
+	--color-ring: var(--ring);
+	--color-sidebar: transparent;
+	--color-sidebar-foreground: var(--sidebar-foreground);
+	--color-sidebar-accent: var(--sidebar-accent);
+	--color-sidebar-accent-foreground: var(--foreground);
+	--color-sidebar-border: var(--border);
+	--color-sidebar-ring: var(--ring);
+	--shadow-float: var(--float);
+	--radius-sm: calc(var(--radius) - 4px);
+	--radius-md: calc(var(--radius) - 2px);
+	--radius-lg: var(--radius);
+	--radius-xl: calc(var(--radius) + 4px);
+	--radius-4xl: 26px;
+}
+
+[data-ui] {
+	--radius: 0.625rem;
+	--background: var(--semantic-color-background-surface);
+	--foreground: var(--semantic-color-text-primary);
+	/* A step above the page it floats over. */
+	--popover: color-mix(in srgb, var(--semantic-color-text-primary) 6%, var(--semantic-color-background-surface));
+	--primary: var(--semantic-color-background-fill-primary);
+	--primary-foreground: var(--semantic-color-text-on-primary-fill);
+	--secondary: var(--semantic-color-background-fill-secondary-hover);
+	--muted: color-mix(in srgb, var(--semantic-color-text-primary) 8%, var(--semantic-color-background-surface));
+	--muted-foreground: var(--semantic-color-text-secondary);
+	--destructive: var(--semantic-color-text-negative);
+	--success: var(--semantic-color-text-positive);
+	--warning: var(--semantic-color-text-warning);
+	--info: var(--semantic-color-text-information);
+	/* What floats: a ring in place of a border, and depth under it. On dark the ring does the work; the shadow only
+	   quiets the text the thing covers. */
+	--float: 0 0 0 1px rgb(0 0 0 / 0.07), 0 2px 6px -2px rgb(0 0 0 / 0.08), 0 12px 32px -12px rgb(0 0 0 / 0.18);
+	--border: color-mix(in srgb, var(--semantic-color-text-primary) 9%, transparent);
+	--input: color-mix(in srgb, var(--semantic-color-text-primary) 15%, transparent);
+	--ring: var(--semantic-color-focus-ring);
+	--sidebar-foreground: color-mix(in srgb, var(--semantic-color-text-primary) 72%, var(--semantic-color-background-canvas));
+	--sidebar-accent: color-mix(in srgb, var(--semantic-color-text-primary) 9%, var(--semantic-color-background-canvas));
+
+	:root[data-color-scheme="dark"] & { --float: 0 0 0 1px rgb(255 255 255 / 0.1), 0 16px 40px -12px rgb(0 0 0 / 0.7); }
+
+	/* Tailwind's preflight, for these components alone, and weaker than any utility. What another plugin draws inside
+	   (a request's own form, in an element with `data-guest-of="<plugin>"`) keeps its own look. */
+	:where(&, & *:not([data-guest-of="kit-scope"] *)) { &, &::before, &::after { box-sizing: border-box; border: 0 solid var(--border); } }
+	:where(& *):where(:not([data-guest-of="kit-scope"] *)) { margin: 0; padding: 0; }
+	:where(& a):where(:not([data-guest-of="kit-scope"] *)) { color: inherit; text-decoration: inherit; }
+	:where(& :is(button, input, textarea)):where(:not([data-guest-of="kit-scope"] *)) { background: transparent; color: inherit; font: inherit; letter-spacing: inherit; border-radius: 0; }
+	:where(& :is(ul, ol)):where(:not([data-guest-of="kit-scope"] *)) { list-style: none; }
+	:where(& button):where(:not([data-guest-of="kit-scope"] *)) { cursor: pointer; }
+
+	@tailwind utilities source(none);
+
+	/* Fingers: 44px targets, and 16px fields (iOS zooms into smaller ones). */
+	@media (pointer: coarse) {
+		& :is([data-slot="button"], [data-slot="tabs-trigger"], [data-slot="dropdown-menu-item"], [data-slot="dropdown-menu-sub-trigger"]) { min-height: 44px; }
+		& :is([data-slot="sidebar-menu-button"], [data-slot="sidebar-menu-sub-button"], [data-slot="sidebar-group-label"]) { min-height: 40px; }
+		& [data-slot="button"][data-size^="icon"] { min-width: 44px; }
+		& [data-slot="tabs-list"] { height: auto; }
+		& :is([data-slot="input-group"], [data-slot="input"]) { min-height: 44px; }
+		& :is(input, textarea) { font-size: 16px; }
+	}
+	@media (prefers-reduced-motion: reduce) { & * { animation: none !important; transition: none !important; } }
+}

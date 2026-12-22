@@ -1,0 +1,14 @@
+/* The sidebar has one Spotify row, the section's, which carries the selection: the tree's own is hidden. */
+[data-coding-item]:has(.treeRow) {
+	display: none;
+}
+
+/* The mini player's progress moves on by itself between reads. */
+.bar {
+	transition: width 500ms linear;
+}
+@media (prefers-reduced-motion: reduce) {
+	.bar {
+		transition: none;
+	}
+}

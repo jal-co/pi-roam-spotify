@@ -1,0 +1,6 @@
+/* Pi's mark fills its chip at any size of SpotiPi's mark (`PiMark` takes pixels). */
+.pi > svg {
+	display: block;
+	width: 100%;
+	height: 100%;
+}

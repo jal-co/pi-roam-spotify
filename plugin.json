@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "jalco.spotify",
+	"version": "0.1.0",
+	"title": "SpotiPi",
+	"description": "SpotiPi: Spotify in Pi Roam: what's playing, playback controls, search and queue, devices, your playlists and liked songs, and agent tools for the same.",
+	"icon": "apps",
+	"requires": ["pi.things", "pi.coding", "pi.auth", "pi.secrets", "pi.harness"]
+}
