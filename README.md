@@ -28,10 +28,30 @@ It uses Spotify's Web API through an app of your own, so the sign-in and its lim
 You need Pi Roam 1.10 or later, and Spotify Premium for the controls. A Free account still shows what plays, search
 and the library.
 
+SpotiPi is a Pi Roam plugin (`jalco.spotify`), not a Pi CLI extension: it doesn't load in the `pi` command line.
+
+### Install
+
+From a terminal on the machine Pi Roam runs on, from git:
+
+```sh
+pi-roam plugin install git:github.com/jal-co/pi-roam-spotify
+```
+
+Or from a folder, which loads in place: edit it, then press **Apply** on the Plugins page to reload it.
+
 ```sh
 git clone https://github.com/jal-co/pi-roam-spotify
 pi-roam plugin install "$PWD/pi-roam-spotify"
 ```
+
+Or in Pi Roam itself: **Plugins → Add plugin**, paste the source (the git address or the folder's path), press
+**Look up**, check that it finds `jalco.spotify`, then press **Install**. A git install from a terminal may ask for
+`--yes`. To remove it, open its source under **Plugins** and remove it.
+
+A plugin runs on the machine that hosts your Pi, so read its code before you install it.
+
+### Connect Spotify
 
 Then open **SpotiPi** at the bottom of the sidebar. The page walks you through it:
 
