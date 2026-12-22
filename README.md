@@ -1,4 +1,15 @@
-# SpotiPi
+<p align="center">
+  <img src="https://shieldcn.dev/header/glow.svg?title=SpotiPi&subtitle=Spotify+in+Pi+Roam&theme=green&logo=https%3A%2F%2Fraw.githubusercontent.com%2Fjal-co%2Fpi-roam-spotify%2Fmain%2Fdocs%2Flogo.png" alt="SpotiPi: Spotify in Pi Roam" />
+</p>
+
+<p align="center">
+  <a href="https://pi.dev/roam"><img src="https://shieldcn.dev/badge/Pi%20Roam-1.10%2B.svg?logo=lu:Puzzle" alt="Pi Roam 1.10+" /></a>
+  <a href="https://www.spotify.com/premium/"><img src="https://shieldcn.dev/badge/Spotify-Premium.svg?logo=spotify&logoColor=brand" alt="Spotify Premium for the controls" /></a>
+  <a href="LICENSE"><img src="https://shieldcn.dev/github/license/jal-co/pi-roam-spotify.svg" alt="License" /></a>
+  <a href="https://github.com/jal-co/pi-roam-spotify/commits/main"><img src="https://shieldcn.dev/github/last-commit/jal-co/pi-roam-spotify.svg" alt="Last commit" /></a>
+  <a href="https://github.com/jal-co/pi-roam-spotify/stargazers"><img src="https://shieldcn.dev/github/stars/jal-co/pi-roam-spotify.svg" alt="Stars" /></a>
+</p>
+
 
 Spotify inside [Pi Roam](https://pi.dev/roam): what's playing, the controls, search and the queue, your devices, your
 playlists and liked songs, and tools for your agents to do the same when you ask them ("put on something calm", "skip
